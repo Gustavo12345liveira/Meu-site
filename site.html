@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site com Abas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Meu Site</h1>
+    <p>Página inicial normal + Estudos em níveis</p>
+</header>
+
+<nav>
+    <button onclick="abrirAba('inicio')">Início</button>
+    <button onclick="abrirAba('estudos')">Estudos</button>
+    <button onclick="abrirAbaProtegida()">P ;_;</button>
+</nav>
+
+<div id="inicio" class="aba">
+    <h2>Página Inicial</h2>
+    <p>Bem-vindo ao site.</p>
+</div>
+
+<div id="estudos" class="aba">
+    <h2>Estudos</h2>
+    <button class="botao" onclick="abrirAba('calculo')">Cálculo 1</button>
+</div>
+
+<div id="calculo" class="aba">
+    <h2>Cálculo 1</h2>
+    <button class="botao" onclick="abrirAba('limites')">Limites</button>
+</div>
+
+<div id="limites" class="aba">
+    <h2>Limites</h2>
+    <h3>Calcule os limites, se existirem</h3>
+
+    
+<div class="exercicio">
+    <strong>1)</strong>
+    <span class="lim">LIM<br>x → 0</span>
+    <span>(5x² − 2x + 3)</span>
+</div>
+
+<div class="exercicio">
+    <strong>2)</strong>
+    <span class="lim">LIM<br>x → −3</span>
+    <span class="fracao">
+        <span class="num">x² − x + 12</span>
+        <span class="den">x + 3</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>3)</strong>
+    <span class="lim">LIM<br>x → −3</span>
+    <span class="fracao">
+        <span class="num">x² − x − 12</span>
+        <span class="den">x + 3</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>4)</strong>
+    <span class="lim">LIM<br>x → −2</span>
+    <span class="fracao">
+        <span class="num">x + 2</span>
+        <span class="den">x² − x − 6</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>5)</strong>
+    <span class="lim">LIM<br>x → 1</span>
+    <span class="fracao">
+        <span class="num">x² + x − 2</span>
+        <span class="den">x² − 3x + 2</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>6)</strong>
+    <span class="lim">LIM<br>h → 0</span>
+    <span class="fracao">
+        <span class="num">(h − 5)² − 25</span>
+        <span class="den">h</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>7)</strong>
+    <span class="lim">LIM<br>x → −1</span>
+    <span class="fracao">
+        <span class="num">x² − x − 2</span>
+        <span class="den">x + 1</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>8)</strong>
+    <span class="lim">LIM<br>x → 1</span>
+    <span class="fracao">
+        <span class="num">x² − x − 2</span>
+        <span class="den">x + 1</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>9)</strong>
+    <span class="lim">LIM<br>t → 1</span>
+    <span class="fracao">
+        <span class="num">t³ − t</span>
+        <span class="den">t² − 1</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>10)</strong>
+    <span class="lim">LIM<br>x → −1</span>
+    <span class="fracao">
+        <span class="num">x² − x − 3</span>
+        <span class="den">x + 1</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>11)</strong>
+    <span class="lim">LIM<br>x → 2</span>
+    <span class="fracao">
+        <span class="num">t² + t − 6</span>
+        <span class="den">t² − 4</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>12)</strong>
+    <span class="lim">LIM<br>x → 2</span>
+    <span class="fracao">
+        <span class="num">t² + t − 6</span>
+        <span class="den">t² − 4</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>13)</strong>
+    <span class="lim">LIM<br>t → 0</span>
+    <span class="fracao">
+        <span class="num">
+            <span style="display:inline-flex;align-items:flex-start;">
+                <span style="font-size:16px;">√</span>
+                <span style="border-top:1px solid black;padding:1px 4px;">2 − t</span>
+            </span>
+            −
+            <span style="display:inline-flex;align-items:flex-start;">
+                <span style="font-size:16px;">√</span>
+                <span style="border-top:1px solid black;padding:1px 4px;">2</span>
+            </span>
+        </span>
+        <span class="den">t</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>14)</strong>
+    <span class="lim">LIM<br>x → 1</span>
+    <span>
+        [
+        <span class="fracao">
+            <span class="num">1</span>
+            <span class="den">x − 1</span>
+        </span>
+        −
+        <span class="fracao">
+            <span class="num">2</span>
+            <span class="den">x² − 1</span>
+        </span>
+        ]
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>15)</strong>
+    <span class="lim">LIM<br>x → 2</span>
+    <span class="fracao">
+        <span class="num">
+            <span class="fracao">
+                <span class="num">1</span>
+                <span class="den">x</span>
+            </span>
+            −
+            <span class="fracao">
+                <span class="num">1</span>
+                <span class="den">2</span>
+            </span>
+        </span>
+        <span class="den">x − 2</span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>16)</strong>
+    <span class="lim">LIM<br>x → 0</span>
+    <span class="fracao">
+        <span class="num">x</span>
+        <span class="den">
+            <span style="display:inline-flex;align-items:flex-start;">
+                <span style="font-size:16px;">√</span>
+                <span style="border-top:1px solid black;padding:1px 4px;">1 + 3x</span>
+            </span>
+            − 1
+        </span>
+    </span>
+</div>
+
+<div class="exercicio">
+    <strong>17)</strong>
+    <span class="lim">LIM<br>x → 2</span>
+    <span class="fracao">
+        <span class="num">
+            x −
+            <span style="display:inline-flex;align-items:flex-start;">
+                <span style="font-size:16px;">√</span>
+                <span style="border-top:1px solid black;padding:1px 4px;">3x − 2</span>
+            </span>
+        </span>
+        <span class="den">x² − 4</span>
+    </span>
+</div>
+
+    <button class="botao" onclick="abrirAba('calculo')">⬅ Voltar</button>
+</div>
+
+<div id="protegida" class="aba">
+    <h2>Área P ;_;</h2>
+    <p>Senha correta 😈</p>
+</div>
+
+<footer>
+    <p>© 2025 - Meu Site</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

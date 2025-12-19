@@ -1,0 +1,84 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header{
+    background: #333;
+    color: #fff;
+    padding: 20px;
+}
+
+nav{
+    display: flex;
+    background: #555;
+}
+
+nav button{
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: #555;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button:hover{
+    background: #777;
+}
+
+.aba{
+    display: none;
+    padding: 20px;
+}
+
+.botao{
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+footer{
+    background: #333;
+    color: #fff;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* ===== EXERCÍCIOS ===== */
+.exercicio{
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.lim{
+    font-size: 14px;
+    text-align: center;
+    min-width: 65px;
+}
+
+.fracao{
+    display: inline-block;
+    text-align: center;
+}
+
+.num{
+    display: block;
+    border-bottom: 1px solid black;
+    padding: 2px 6px;
+}
+
+.den{
+    display: block;
+    padding-top: 2px;
+}
